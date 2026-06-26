@@ -1,0 +1,264 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Menu */
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.menu-play{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    width: 100vw;
+    
+ 
+}
+
+.menu-play-buttonlist{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 20vw;
+}
+
+.menu-play-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    width: 100%;
+    background-color: #555;
+    color: white;
+    font-size: 2em;
+    margin: 1vh 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.menu-play-button:hover{
+    background-color: #777;
+    transition: 0.3s;
+    
+
+}
+
+/* Seleção de Personagem */
+
+.menu-chars{
+    display: none;
+    justify-content: center;
+    align-items: center;
+   
+    height:100vh;
+    width: 100vw;
+}
+
+.menu-chars-box{
+    display: flex;
+    flex-direction: space-between;
+    justify-content: center;
+    align-items: center;
+    height: 90%;
+    width: 80%;
+  
+    background-color: #555;
+    border-radius: 5px;
+    
+}
+
+.menu-closeChar{
+
+    position: absolute;
+    align-self: baseline;
+    top: 3%;
+    left: 9%;
+
+    padding: 8px 15px;
+    background-color: #333;
+    border-radius: 5px;
+
+    color: white;
+    font-weight: bolder;
+        transition: 0.1s;
+    
+}
+
+.menu-closeChar:hover{
+   background-color: #777;
+    cursor: pointer;
+}
+
+.menu-chars-charlist{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    height: 80%;
+    width: 70%;
+    padding: 40px;
+
+}
+
+.menu-chars-char{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #777;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.5em;
+    color: white;
+    padding: 14px;
+}
+
+.menu-chars-charimg{
+    height: 120px;
+    width: 120px;
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    border-radius: 8px;
+    margin: 10px 0px;
+
+}
+
+.menu-chars-charimg img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+        border-radius: 5px;
+}
+
+
+.selected{
+    background-color: #52e731;
+    box-shadow: #52e731 0px 0px 5px;
+    transition: 0.6s;
+    
+}
+
+
+/* Descrição do Personagem */
+
+.menu-chars-chardesc-box{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        flex-direction: column;
+    height: 100%;
+    width: 30%;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.menu-chars-chardesc {
+    height: 90%;
+    width: 90%;
+    flex-direction: column;
+
+    
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.05s ease-in-out, visibility 0.05s ease-in-out;
+}
+
+
+.menu-chars-chardescimg{
+    height: 150px;
+    width: 150px;
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Rhu5zCgotUzzlutqiJOsKp-SNpflHqKebg&s");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+ 
+   border-radius: 5px;
+    margin: 2px auto;
+    margin-top: 18px;
+}
+
+.menu-chars-chardescname{
+    font-size: 2em;
+    margin: 10px 0px;
+    text-align: center;
+}
+
+.menu-chars-chardescinfo{
+    font-size: 1em;
+    height: 15%;
+    text-align: justify;
+    margin: 10px 0px;
+            margin-top: -10px;
+}
+
+.menu-chars-chardescstat-title{
+    font-size: 1.2em;
+    margin: 0px 0px;  
+    font-weight: bold;
+}
+
+.menu-chars-chardescstat-box{
+    height: 100%;
+    display: flex;
+
+ 
+    flex-wrap: wrap;
+ 
+    overflow: hidden;
+
+}
+.menu-chars-chardescstat{
+    font-size: 1em;
+    height: 20px;
+    width: 48%;
+    text-align: left;
+    margin: 2px 1%;
+
+}
+
+.visible-desc {
+    opacity: 1;
+    visibility: visible;
+
+}
+
+
+.menu-char-startgame{
+   
+margin-top: -30px;
+    padding: 10px 50px;
+    background-color: #333;
+    border-radius: 10px;
+    border: 2px solid #777;
+
+    color: white;
+    font-weight: bolder;
+    transition: 0.1s;
+    font-size: 25px;
+}
+
+.menu-char-startgame:hover{
+   
+    transition: 0.8s;
+    cursor: pointer;
+}

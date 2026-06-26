@@ -1,0 +1,8 @@
+-- Tabela de Usuário
+CREATE TABLE tbUsuario (
+    codUsuario INT AUTO_INCREMENT PRIMARY KEY,
+    nomeUsuario VARCHAR(100),
+    emailUsuario VARCHAR(100),
+    senhaUsuario VARCHAR(100),
+    idadeUsuario INT
+);
